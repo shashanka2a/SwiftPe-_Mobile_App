@@ -48,7 +48,7 @@ export function DashboardScreen({ onNavigate }: DashboardScreenProps) {
   ];
 
   return (
-    <div className="p-6 space-y-6 pb-40">
+    <div className="p-6 space-y-6">
       {/* Welcome Header */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}

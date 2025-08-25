@@ -20,7 +20,7 @@ const screens = [
 
 export function Navigation({ currentScreen, onScreenChange }: NavigationProps) {
   return (
-    <Card className="fixed bottom-0 left-0 right-0 mx-4 mb-6 p-1 bg-white/95 backdrop-blur-xl border border-gray-100 shadow-xl">
+    <Card className="fixed bottom-4 left-4 right-4 z-50 p-1 bg-white/95 backdrop-blur-xl border border-gray-100 shadow-xl">
       <div className="flex justify-around items-center relative">
         {screens.map((screen) => {
           const IconComponent = screen.icon;

@@ -31,7 +31,7 @@ export function PayScreen({ onNext }: PayScreenProps) {
   };
 
   return (
-    <div className="p-6 space-y-8 pb-40">
+    <div className="p-6 space-y-8">
       <motion.div 
         className="text-center"
         initial={{ opacity: 0, y: 20 }}

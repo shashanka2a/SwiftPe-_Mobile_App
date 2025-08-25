@@ -55,7 +55,7 @@ export function KYCScreen({ onNext }: KYCScreenProps) {
   const progress = ((currentStep + 1) / steps.length) * 100;
 
   return (
-    <div className="p-6 space-y-8">
+    <div className="p-6 space-y-8 pb-48">
       <motion.div 
         className="text-center"
         initial={{ opacity: 0, y: 20 }}

@@ -50,7 +50,7 @@ export default function Home() {
       
       <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
         {/* Mobile Container */}
-        <div className="max-w-md mx-auto bg-white min-h-screen shadow-2xl relative overflow-hidden">
+        <div className="max-w-md mx-auto bg-white min-h-screen shadow-2xl relative overflow-hidden flex flex-col">
           {/* Header */}
           <div className="sticky top-0 z-10 bg-white/95 backdrop-blur-xl border-b border-gray-100 px-6 py-4">
             <div className="flex items-center justify-between">
@@ -71,7 +71,7 @@ export default function Home() {
           </div>
 
           {/* Screen Content with Animations */}
-          <div className="pb-32 relative">
+          <div className="relative flex-1 overflow-hidden">
             <AnimatePresence mode="wait">
               <motion.div
                 key={currentScreen}
@@ -80,7 +80,8 @@ export default function Home() {
                 animate="animate"
                 exit="exit"
                 transition={pageTransition}
-                className="absolute inset-0"
+                className="absolute inset-0 overflow-y-auto"
+                style={{ paddingBottom: '120px' }}
               >
                 {renderScreen()}
               </motion.div>

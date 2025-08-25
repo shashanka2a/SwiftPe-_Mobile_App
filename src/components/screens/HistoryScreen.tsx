@@ -110,7 +110,7 @@ export function HistoryScreen({ onNavigate }: HistoryScreenProps) {
   );
 
   return (
-    <div className="p-6 space-y-6 pb-40">
+    <div className="p-6 space-y-6">
       {/* Header */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}

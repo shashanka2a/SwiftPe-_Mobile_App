@@ -85,7 +85,7 @@ export function BridgeScreen({ onNavigate }: BridgeScreenProps) {
   };
 
   return (
-    <div className="p-6 space-y-6 pb-40">
+    <div className="p-6 space-y-6">
       {/* Header */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
@@ -161,7 +161,7 @@ export function BridgeScreen({ onNavigate }: BridgeScreenProps) {
                       type="number"
                       value={fromAmount}
                       onChange={(e) => handleFromAmountChange(e.target.value)}
-                      className="pl-20 pr-16 h-14 text-lg font-semibold"
+                      className="pl-24 pr-16 h-14 text-lg font-semibold"
                       placeholder="0.00"
                     />
                     <Button
