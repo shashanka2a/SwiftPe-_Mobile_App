@@ -201,7 +201,7 @@ export function BridgeScreen({ onNavigate }: BridgeScreenProps) {
                     <Input
                       value={`₹${toAmount}`}
                       readOnly
-                      className="pl-20 h-14 text-lg font-semibold bg-slate-50"
+                      className="pl-24 h-14 text-lg font-semibold bg-slate-50"
                     />
                   </div>
                 </div>
